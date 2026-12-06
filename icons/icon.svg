@@ -1,0 +1,54 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  width="512"
+  height="512"
+>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+
+  <rect width="512" height="512" fill="url(#bg-grad)" />
+
+
+  <circle
+    cx="256"
+    cy="256"
+    r="156"
+    fill="#ffffff"
+    fill-opacity="0.14"
+    stroke="#ffffff"
+    stroke-width="18"
+  />
+  <path
+    d="M 256 256 L 256 100 A 156 156 0 0 1 366.3 366.3 Z"
+    fill="#fbbf24"
+    stroke="#ffffff"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+  <line
+    x1="256"
+    y1="100"
+    x2="256"
+    y2="412"
+    stroke="#ffffff"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="100"
+    y1="256"
+    x2="412"
+    y2="256"
+    stroke="#ffffff"
+    stroke-width="12"
+    stroke-linecap="round"
+  />
+  <circle cx="256" cy="256" r="16" fill="#ffffff" />
+</svg>
