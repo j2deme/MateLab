@@ -10,10 +10,10 @@
       id: "fractions",
       label: "Fracciones",
       sections: [
-        { id: "explore", label: "Explorar y Decimal" },
-        { id: "ops", label: "Suma y Resta" },
-        { id: "factors", label: "Taller m.c.m. / m.c.d." },
-        { id: "challenges", label: "Retos Tipo Guía" },
+        { id: "explore", icon: "🔍", label: "Explorar y Decimal" },
+        { id: "ops", icon: "➕➖", label: "Suma y Resta" },
+        { id: "factors", icon: "🧮", label: "Taller m.c.m. / m.c.d." },
+        { id: "challenges", icon: "🏆", label: "Retos Tipo Guía" },
       ],
     },
   ];
@@ -34,7 +34,7 @@
     tabsEl.innerHTML = mod.sections
       .map((sec) => {
         const isActive = currentSection === sec.id;
-        return `<button type="button" class="tab-btn ${isActive ? "active" : ""}" data-sec="${sec.id}" aria-pressed="${isActive}">${sec.label}</button>`;
+        return `<button type="button" class="tab-btn ${isActive ? "active" : ""}" data-sec="${sec.id}" aria-pressed="${isActive}"><span class="tab-icon" aria-hidden="true">${sec.icon}</span><span class="tab-label">${sec.label}</span></button>`;
       })
       .join("");
   }
@@ -90,6 +90,13 @@
         if (handled) {
           renderTabs();
         }
+      });
+
+      mainEl.addEventListener("input", (e) => {
+        if (!window.FractionLab) return;
+        const inputEl = e.target.closest("[data-input]");
+        if (!inputEl) return;
+        window.FractionLab.handleInput(inputEl, mainEl, appState.visualStyle);
       });
     }
 

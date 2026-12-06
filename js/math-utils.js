@@ -56,7 +56,7 @@ window.MathUtils = (() => {
     const remAbs = absNum % den;
     return {
       whole: sign * wholeAbs,
-      num: remAbs,
+      num: sign * remAbs,
       den,
       isExactWhole: remAbs === 0,
     };
